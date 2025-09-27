@@ -1,0 +1,1 @@
+# Alright i have started to lay the foundation now. Still unclear as to what EXACTLY IT will be but i am positive i will figure it out.
